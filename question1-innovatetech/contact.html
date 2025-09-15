@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - InnovateTech Solutions</title>
+    <meta name="description" content="Get in touch with InnovateTech Solutions for your technology needs.">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://via.placeholder.com/150x50/3b82f6/ffffff?text=InnovateTech" alt="InnovateTech Solutions Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Ready to start your next project? Get in touch with our team.</p>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-details">
+                        <h2>Get In Touch</h2>
+                        <address>
+                            <strong>InnovateTech Solutions</strong><br>
+                            123 Tech Street<br>
+                            Innovation City, IC 12345<br>
+                            United States
+                        </address>
+                        <p><strong>Phone:</strong> <a href="tel:+1234567890">(123) 456-7890</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@innovatetech.com">info@innovatetech.com</a></p>
+                        <p><strong>Website:</strong> <a href="https://www.innovatetech.com">www.innovatetech.com</a></p>
+                    </div>
+                    <div class="office-hours">
+                        <h3>Office Hours</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday - Friday</td>
+                                    <td>9:00 AM - 6:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday</td>
+                                    <td>10:00 AM - 4:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Sunday</td>
+                                    <td>Closed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-form">
+            <div class="container">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="post" enctype="multipart/form-data">
+                    <fieldset class="personal-info">
+                        <legend>Personal Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company/Organization</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="inquiry-details">
+                        <legend>Inquiry Details</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="serviceInterest">Service Interest</label>
+                                <select id="serviceInterest" name="serviceInterest">
+                                    <option value="">Select a service</option>
+                                    <option value="web-dev">Web Development</option>
+                                    <option value="mobile-apps">Mobile Apps</option>
+                                    <option value="consulting">Consulting</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Project Timeline</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="timeline" value="asap"> ASAP</label>
+                                    <label><input type="radio" name="timeline" value="1-3months"> 1-3 months</label>
+                                    <label><input type="radio" name="timeline" value="3-6months"> 3-6 months</label>
+                                    <label><input type="radio" name="timeline" value="6+months"> 6+ months</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="budget">Budget Range</label>
+                                <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="25000">
+                                <output for="budget">$25,000</output>
+                            </div>
+                            <div class="form-group">
+                                <label>Project Type</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" name="projectType" value="website"> New Website</label>
+                                    <label><input type="checkbox" name="projectType" value="redesign"> Redesign</label>
+                                    <label><input type="checkbox" name="projectType" value="mobile"> Mobile App</label>
+                                    <label><input type="checkbox" name="projectType" value="ecommerce"> E-commerce</label>
+                                    <label><input type="checkbox" name="projectType" value="other"> Other</label>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="message-details">
+                        <legend>Project Description</legend>
+                        <div class="form-group">
+                            <label for="projectDescription">Tell us about your project *</label>
+                            <textarea id="projectDescription" name="projectDescription" rows="4" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="requirementsFile">Requirements Document</label>
+                            <input type="file" id="requirementsFile" name="requirementsFile" accept=".pdf,.doc,.docx">
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Contact Method</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="contactMethod" value="email"> Email</label>
+                                <label><input type="radio" name="contactMethod" value="phone"> Phone</label>
+                                <label><input type="radio" name="contactMethod" value="video"> Video Call</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="terms">
+                        <legend>Terms and Conditions</legend>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="terms" required>
+                                I agree to the <a href="#" target="_blank">Terms of Service</a> and <a href="#" target="_blank">Privacy Policy</a> *
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter">
+                                Subscribe to our newsletter for updates and insights
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit Inquiry</button>
+                        <button type="reset" class="btn-secondary">Reset Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <address>
+                        123 Tech Street<br>
+                        Innovation City, IC 12345<br>
+                        United States
+                    </address>
+                    <p>Phone: <a href="tel:+1234567890">(123) 456-7890</a></p>
+                    <p>Email: <a href="mailto:info@innovatetech.com">info@innovatetech.com</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul class="social-links">
+                        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+                        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+                        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 InnovateTech Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to update budget range output
+        const budgetRange = document.getElementById('budget');
+        const budgetOutput = document.querySelector('output[for="budget"]');
+
+        budgetRange.addEventListener('input', function() {
+            budgetOutput.textContent = '$' + this.value.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        });
+    </script>
+</body>
+</html>

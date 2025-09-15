@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - InnovateTech Solutions</title>
+    <meta name="description" content="Admin dashboard for managing InnovateTech Solutions operations.">
+    <link rel="icon" href="../question1-innovatetech/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Dashboard</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><span class="icon">📊</span> Dashboard</a></li>
+                    <li><a href="#"><span class="icon">📦</span> Products</a></li>
+                    <li><a href="#"><span class="icon">👥</span> Customers</a></li>
+                    <li><a href="#"><span class="icon">📈</span> Analytics</a></li>
+                    <li><a href="#"><span class="icon">⚙️</span> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <img src="images/user-avatar.png" alt="User Avatar" class="avatar">
+                    <div class="user-info">
+                        <p class="user-name">John Doe</p>
+                        <p class="user-role">Administrator</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <header class="header">
+            <div class="header-content">
+                <h1>Dashboard Overview</h1>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search...">
+                        <button type="submit">🔍</button>
+                    </div>
+                    <div class="notifications">
+                        <button class="notification-btn">🔔</button>
+                        <div class="notification-dropdown">
+                            <div class="notification-item">
+                                <p>New order received</p>
+                                <span>2 minutes ago</span>
+                            </div>
+                            <div class="notification-item">
+                                <p>Server maintenance scheduled</p>
+                                <span>1 hour ago</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="user-menu">
+                        <img src="images/user-avatar.png" alt="User Avatar" class="avatar">
+                        <div class="user-dropdown">
+                            <a href="#">Profile</a>
+                            <a href="#">Settings</a>
+                            <a href="#">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="stats-section">
+                <h2>Key Metrics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-content">
+                            <h3>$124,563</h3>
+                            <p>Total Revenue</p>
+                            <span class="stat-change positive">+12.5%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-content">
+                            <h3>2,847</h3>
+                            <p>Total Users</p>
+                            <span class="stat-change positive">+8.2%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🛒</div>
+                        <div class="stat-content">
+                            <h3>1,429</h3>
+                            <p>Total Orders</p>
+                            <span class="stat-change positive">+15.3%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-content">
+                            <h3>23.8%</h3>
+                            <p>Growth Rate</p>
+                            <span class="stat-change positive">+5.1%</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tables-section">
+                <div class="table-container">
+                    <h2>Recent Orders</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Product</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD-001</td>
+                                <td>Alice Johnson</td>
+                                <td>Web Development Package</td>
+                                <td>$2,500</td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>2024-01-15</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-002</td>
+                                <td>Bob Smith</td>
+                                <td>Mobile App Development</td>
+                                <td>$5,000</td>
+                                <td><span class="status-badge in-progress">In Progress</span></td>
+                                <td>2024-01-14</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-003</td>
+                                <td>Carol Davis</td>
+                                <td>Consulting Services</td>
+                                <td>$1,200</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>2024-01-13</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-004</td>
+                                <td>David Wilson</td>
+                                <td>Cloud Migration</td>
+                                <td>$8,500</td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>2024-01-12</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-005</td>
+                                <td>Eve Brown</td>
+                                <td>UI/UX Design</td>
+                                <td>$3,200</td>
+                                <td><span class="status-badge in-progress">In Progress</span></td>
+                                <td>2024-01-11</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-006</td>
+                                <td>Frank Miller</td>
+                                <td>E-commerce Platform</td>
+                                <td>$12,000</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>2024-01-10</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-007</td>
+                                <td>Grace Lee</td>
+                                <td>API Development</td>
+                                <td>$4,800</td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>2024-01-09</td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-008</td>
+                                <td>Henry Taylor</td>
+                                <td>Database Optimization</td>
+                                <td>$2,800</td>
+                                <td><span class="status-badge in-progress">In Progress</span></td>
+                                <td>2024-01-08</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3"><strong>Total</strong></td>
+                                <td><strong>$39,000</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <div class="table-container">
+                    <h2>User Analytics</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th colspan="3">User Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="3" class="category">Premium Users</td>
+                                <td>Active</td>
+                                <td>1,245</td>
+                            </tr>
+                            <tr>
+                                <td>Inactive</td>
+                                <td>156</td>
+                            </tr>
+                            <tr>
+                                <td>Total</td>
+                                <td>1,401</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="3" class="category">Standard Users</td>
+                                <td>Active</td>
+                                <td>892</td>
+                            </tr>
+                            <tr>
+                                <td>Inactive</td>
+                                <td>234</td>
+                            </tr>
+                            <tr>
+                                <td>Total</td>
+                                <td>1,126</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="3" class="category">Free Users</td>
+                                <td>Active</td>
+                                <td>320</td>
+                            </tr>
+                            <tr>
+                                <td>Inactive</td>
+                                <td>98</td>
+                            </tr>
+                            <tr>
+                                <td>Total</td>
+                                <td>418</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td><strong>Grand Total</strong></td>
+                                <td><strong>All Users</strong></td>
+                                <td><strong>2,945</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="actions-container">
+                    <form class="add-product-form">
+                        <h3>Add New Product</h3>
+                        <fieldset>
+                            <legend>Product Information</legend>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="productName">Product Name *</label>
+                                    <input type="text" id="productName" name="productName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="category">Category</label>
+                                    <select id="category" name="category">
+                                        <option value="">Select category</option>
+                                        <option value="web-dev">Web Development</option>
+                                        <option value="mobile">Mobile Apps</option>
+                                        <option value="consulting">Consulting</option>
+                                        <option value="design">Design</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="price">Price ($)</label>
+                                    <input type="number" id="price" name="price" min="0" step="0.01">
+                                </div>
+                                <div class="form-group">
+                                    <label for="sku">SKU/Code</label>
+                                    <input type="text" id="sku" name="sku" pattern="[A-Z0-9-]+">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Inventory</legend>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="stockQuantity">Stock Quantity</label>
+                                    <input type="number" id="stockQuantity" name="stockQuantity" min="0">
+                                </div>
+                                <div class="form-group">
+                                    <label for="reorderLevel">Reorder Level</label>
+                                    <input type="number" id="reorderLevel" name="reorderLevel" min="0">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="supplier">Supplier</label>
+                                <select id="supplier" name="supplier">
+                                    <option value="">Select supplier</option>
+                                    <option value="supplier1">TechCorp Inc.</option>
+                                    <option value="supplier2">DevSolutions Ltd.</option>
+                                    <option value="supplier3">CloudTech Systems</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Media</legend>
+                            <div class="form-group">
+                                <label for="productImage">Product Image</label>
+                                <input type="file" id="productImage" name="productImage" accept="image/*">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="featured" name="featured">
+                                        Featured Product
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label>Status</label>
+                                    <div class="radio-group">
+                                        <label><input type="radio" name="status" value="active" checked> Active</label>
+                                        <label><input type="radio" name="status" value="inactive"> Inactive</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Save Product</button>
+                            <button type="button" class="btn-secondary">Save & Continue</button>
+                            <button type="reset" class="btn-secondary">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
